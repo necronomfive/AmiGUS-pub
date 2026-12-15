@@ -971,7 +971,7 @@
     (set firmware_target
       (askdir (prompt #which_firmware_target)
         (help #which_firmware_target_help)
-        (default tools_target)
+        (default (tackon tools_target "Firmware"))
         (newpath)
       )
     )

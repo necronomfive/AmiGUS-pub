@@ -985,7 +985,7 @@
           (dest "AmiGUS-Firmware")
           (assigns)
         )
-        (set source_folder "AmiGUS-Firmware:")
+        (set source_folder "AmiGUS-Firmware:Firmware")
       )
     )
   )
@@ -998,7 +998,7 @@
     (makedir firmware_target (infos))
     (copyfiles
       (source source_folder)
-      (pattern "#?.upd")
+      (pattern "#?GUS_FPGA.upd")
       (dest firmware_target)
       (infos)
     )
@@ -1009,14 +1009,13 @@
 (if
   (BITAND what %10000000000000)
   (
-    (message "No AmiGUS mini firmware updates available yet.")
-;    (makedir firmware_target (infos))
-;    (copyfiles
-;      (source source_folder)
-;      (pattern "#?.upd")
-;      (dest firmware_target)
-;      (infos)
-;    )
+    (makedir firmware_target (infos))
+    (copyfiles
+      (source source_folder)
+      (pattern "#?GUS_mini_FPGA.upd")
+      (dest firmware_target)
+      (infos)
+    )
   )
 )
 

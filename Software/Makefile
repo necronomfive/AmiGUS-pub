@@ -350,11 +350,11 @@ package:
 	###########################################################################
 
 	cp Installer/Disk.info                                  $(ADF_DIR5)/
-	cp "../Documentation/AmiGUS mini/AmiGUS mini.guide"     $(ADF_DIR5)/AmiGUSminiV39.guide
+	cp "../Documentation/AmiGUS_mini/AmiGUS mini.guide"     $(ADF_DIR5)/AmiGUSminiV39.guide
 	sed -e "s#MultiView#Sys:Utilities/WDisplay#" \
 	    -e "s#ilbm/#AmiGUS-Manual:ilbm/#"        \
-	    "../Documentation/AmiGUS mini/AmiGUS mini.guide"  > $(ADF_DIR5)/AmiGUSminiV38.guide
-	cp -R "../Documentation/AmiGUS mini/ilbm"               $(ADF_DIR5)
+	    "../Documentation/AmiGUS_mini/AmiGUS mini.guide"  > $(ADF_DIR5)/AmiGUSminiV38.guide
+	cp -R "../Documentation/AmiGUS_mini/ilbm"               $(ADF_DIR5)
 	cp "Installer/AmiGUS mini.guide"                        $(ADF_DIR5)
 	cp "Installer/AmiGUS mini.guide.info"                   $(ADF_DIR5)
 	cp "Installer/AmiGUS mini.guide.infoV38"                $(ADF_DIR5)

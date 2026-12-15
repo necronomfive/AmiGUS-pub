@@ -10,8 +10,8 @@
 ## Step 1: Order PCBs
 
 Use these Gerber files for ordering:
-[/PCB/Gerbers/Version_13](https://github.com/necronomfive/AmiGUS-pub/tree/main/PCB/Gerbers/Version_13) and
-[/PCB/Gerbers/Audiot](https://github.com/necronomfive/AmiGUS-pub/tree/main/PCB/Gerbers/Audiot)
+[/PCB/AmiGUS/Gerbers/Version_13](https://github.com/necronomfive/AmiGUS-pub/tree/main/PCB/AmiGUS/Gerbers/Version_13) and
+[/PCB/AmiGUS/Gerbers/Audiot](https://github.com/necronomfive/AmiGUS-pub/tree/main/PCB/AmiGUS/Gerbers/Audiot)
 
 Not intended as advertising, but here are my JLCPCB settings...
 
@@ -37,7 +37,7 @@ Timeline from my experience:
 
 Example shopping carts for Reichelt and Mouser can be found here:
 
-[/PCB/BOM/AmiGUS_Rev13-example](https://github.com/necronomfive/AmiGUS-pub/tree/main/PCB/BOM/AmiGUS_Rev13-example)
+[/PCB/AmiGUS/BOM/AmiGUS_Rev13-example](https://github.com/necronomfive/AmiGUS-pub/tree/main/PCB/AmiGUS/BOM/AmiGUS_Rev13-example)
 
 Alinea offers the slot bracket separately for a very reasonable €10 - [here](https://www.amiga-shop.net/Amiga-Ha.../Slotblende-fuer-AmiGUS-Soundkarte::1437.html)
 
@@ -79,7 +79,7 @@ Final result:
 
 General Notes
 
-During assembly, use the [interactive BOM](https://htmlpreview.github.io/?https://github.com/necronomfive/AmiGUS-pub/blob/main/PCB/BOM/interactiveBOM.html) to track your progress.
+During assembly, use the [interactive BOM](https://htmlpreview.github.io/?https://github.com/necronomfive/AmiGUS-pub/blob/main/PCB/AmiGUS/BOM/interactiveBOM.html) to track your progress.
 
 My workbench setup includes:
 

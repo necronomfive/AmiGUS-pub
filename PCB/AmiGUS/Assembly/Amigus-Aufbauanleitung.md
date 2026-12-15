@@ -10,8 +10,8 @@
 ## Schritt 1: Platinen bestellen
 
 Zum Bestellen verwendet man die Gerbers
-aus [/PCB/Gerbers/Version_13](https://github.com/necronomfive/AmiGUS-pub/tree/main/PCB/Gerbers/Version_13) und
-[/PCB/Gerbers/Audiot](https://github.com/necronomfive/AmiGUS-pub/tree/main/PCB/Gerbers/Audiot).
+aus [/PCB/AmiGUS/Gerbers/Version_13](https://github.com/necronomfive/AmiGUS-pub/tree/main/PCB/AmiGUS/Gerbers/Version_13) und
+[/PCB/AmiGUS/Gerbers/Audiot](https://github.com/necronomfive/AmiGUS-pub/tree/main/PCB/AmiGUS/Gerbers/Audiot).
 
 Nicht als Werbung gemeint... ich hab hier mal die Settings für JLCPCB angehängt...
 
@@ -37,7 +37,7 @@ Bestellerfahrung und Laufzeiten;
 
 Hier sind die Beispiel-Warenkörbe für Reichelt und Mouser verlinkt:
 
-[/PCB/BOM/AmiGUS_Rev13-example](https://github.com/necronomfive/AmiGUS-pub/tree/main/PCB/BOM/AmiGUS_Rev13-example)
+[/PCB/AmiGUS/BOM/AmiGUS_Rev13-example](https://github.com/necronomfive/AmiGUS-pub/tree/main/PCB/AmiGUS/BOM/AmiGUS_Rev13-example)
 
 Alinea bietet das Slotblech einzeln an, für extrem faire 10€ - [hier](https://www.amiga-shop.net/Amiga-Ha.../Slotblende-fuer-AmiGUS-Soundkarte::1437.html).
 
@@ -80,7 +80,7 @@ Fertig:
 
 Generelle Anmerkungen
 
-Während dem Aufbau lässt sich alles gut mit der [interaktiven BOM](https://htmlpreview.github.io/?https://github.com/necronomfive/AmiGUS-pub/blob/main/PCB/BOM/interactiveBOM.html) ab haken.
+Während dem Aufbau lässt sich alles gut mit der [interaktiven BOM](https://htmlpreview.github.io/?https://github.com/necronomfive/AmiGUS-pub/blob/main/PCB/AmiGUS/BOM/interactiveBOM.html) ab haken.
 
 Ich hab folgendes Equipment verwendet:
 

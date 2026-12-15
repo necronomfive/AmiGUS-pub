@@ -295,9 +295,14 @@ package:
 
 	cp Installer/Disk.info                      $(ADF_DIR3)/
 
-	LATEST_FW=`find ../FPGA/Releases/Amiga/ | grep "\.upd" | sort | tail -n 1` ;\
-	BASENAME_FW=`basename $$LATEST_FW`                          ;\
-	cp $$LATEST_FW                              $(ADF_DIR3)/Firmware       ;\
+	LATEST_AMIGUS_FW=`find ../FPGA/AmiGUS/Releases/Amiga/ | grep "\.upd" | sort | tail -n 1` ;\
+	BASENAME_FW=`basename $$LATEST_AMIGUS_FW`                                                ;\
+	cp $$LATEST_AMIGUS_FW                       $(ADF_DIR3)/Firmware                         ;\
+	cp Installer/fw.info                        $(ADF_DIR3)/Firmware/$$BASENAME_FW.info
+
+	LATEST_AMIGUS_MINI_FW=`find ../FPGA/AmiGUS_mini/Releases/Amiga/ | grep "\.upd" | sort | tail -n 1` ;\
+	BASENAME_FW=`basename $$LATEST_AMIGUS_MINI_FW`                                                     ;\
+	cp $$LATEST_AMIGUS_MINI_FW                  $(ADF_DIR3)/Firmware                                   ;\
 	cp Installer/fw.info                        $(ADF_DIR3)/Firmware/$$BASENAME_FW.info
 
 	# uses python's amitools - https://github.com/cnvogelg/amitools

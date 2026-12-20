@@ -47,26 +47,6 @@ And since we are at it right now, you can own an **AmiGUS** too, either by buyin
  
 # 
 
-## How to Build your AmiGUS
-Here you find all materials to build your own personal AmiGUS card. Most soldering parts have been chosen so that you can build the card, even if you have novice soldering skills. If you are unsure, we recommend to either contact a person who is trustworthy and has the required soldering skills, or buy the card from one of our resellers.
-
-### _PCB Data_
-| File  | Description |
-|-|-|
-|[Download](https://github.com/necronomfive/AmiGUS-pub/raw/main/PCB/AmiGUS/Gerbers/Version_13/250909_Amigus_PCB.zip) | PCB manufacturing files |
-|[Download](https://github.com/necronomfive/AmiGUS-pub/raw/main/PCB/AmiGUS/BOM/AmiGUS_BOM_Rev13.xlsx)| BOM for all components and Mouser references (if available) |
-|[Download](https://github.com/necronomfive/AmiGUS-pub/tree/main/PCB/AmiGUS/Schematics/AmiGUS_Schematics_V13.pdf) | AmiGUS card schematics. |
-
-In terms of PCB manufacturing, both PCBWAY and JLPCB were able to produce functional boards during our prototyping phase. 
-It is recommended that you specify either chamfering or beveling for the slot edge connector in order to prevent mechanical damage to the Zorro slots.
-
-### _Slot Bracket Data_
-| File  | Description |
-|-|-|
-|[Download](https://github.com/necronomfive/AmiGUS-pub/tree/main/Documentation/Datasheets/AmiGUS_Bracket.pdf) | AmiGUS slot bracket holes. |
-
-#
-
 ## PCMCIA Version (aka AmiGUS mini)
 
 * **PCMCIA** card for **Amiga 600 / 1200** coputer.
@@ -160,6 +140,29 @@ The above diagram shows all relevant ports and components of the AmiGUS mini car
 |**JTAG Port**| FPGA programming interface, Altera USB blaster compatible. |
 |**Analogue Input**| This port can directly connect to the AMIGA’s native PAULA audio signal, which is mixed and output with the AmiGUS mini final output.. |
 |**LED VU Meter**| Realtime display of the audio signal level, showing up to 128 levels of intensity.|
+
+#
+
+## How to Build your AmiGUS
+Here you find all materials to build your own personal AmiGUS card. Most soldering parts have been chosen so that you can build the card, even if you have novice soldering skills. If you are unsure, we recommend to either contact a person who is trustworthy and has the required soldering skills, or buy the card from one of our resellers.
+
+### _PCB Data_
+| File  | Description |
+|-|-|
+|[Download](https://github.com/necronomfive/AmiGUS-pub/raw/main/PCB/AmiGUS/Gerbers/Version_13/250909_Amigus_PCB.zip) | PCB manufacturing files |
+|[Download](https://github.com/necronomfive/AmiGUS-pub/raw/main/PCB/AmiGUS/BOM/AmiGUS_BOM_Rev13.xlsx)| BOM for all components and Mouser references (if available) |
+|[Download](https://github.com/necronomfive/AmiGUS-pub/tree/main/PCB/AmiGUS/Schematics/AmiGUS_Schematics_V13.pdf) | AmiGUS card schematics. |
+||[Interactive BOM](https://htmlpreview.github.io/?https://github.com/necronomfive/AmiGUS-pub/blob/main/PCB/AmiGUS/BOM/interactiveBOM.html)|
+
+In terms of PCB manufacturing, both PCBWAY and JLPCB were able to produce functional boards during our prototyping phase. 
+It is recommended that you specify either chamfering or beveling for the slot edge connector in order to prevent mechanical damage to the Zorro slots.
+
+### _Slot Bracket Data_
+| File  | Description |
+|-|-|
+|[Download](https://github.com/necronomfive/AmiGUS-pub/tree/main/Documentation/Datasheets/AmiGUS_Bracket.pdf) | AmiGUS slot bracket holes. |
+
+#
 
 ## How to Build your AmiGUS mini
 

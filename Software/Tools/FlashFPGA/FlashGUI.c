@@ -18,7 +18,7 @@ You should have received a copy of the GNU General Public License
 along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
-#define DEBUG
+//#define DEBUG
 #define INTUI_V36_NAMES_ONLY
 
 #include <exec/types.h>
